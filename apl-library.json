@@ -1,20 +1,20 @@
 {
-  "name": "ramp_packer",
-  "package": "ramp-packer",
-  "version": "1.0.0",
-  "title": "مكتبة ramp_packer — مكتبة RAMP للغة APL للغة APL",
-  "description": "مكتبة RAMP للغة APL. كلمات عربية للغة APL تلف حزمة RAMP.",
-  "entry": "ramp_packer_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ramp-packer"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ramp_packer"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ramp_packer"
+ "name": "ramp_packer",
+ "package": "ramp-packer",
+ "version": "1.0.0",
+ "title": "مكتبة ramp_packer للغة APL",
+ "description": "مكتبة RAMP للغة APL. كلمات عربية للغة APL تلف حزمة RAMP.",
+ "entry": "ramp_packer_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ramp-packer"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ramp_packer"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ramp_packer"
 }
