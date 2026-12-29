@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة ramp_packer للغة APL
 
 مكتبة RAMP للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `RAMP`.
